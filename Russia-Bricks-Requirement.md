@@ -1,5 +1,3 @@
-![](C:\Users\i340959\Downloads\Books\0c834dc1.jpg)**References**
-1. 
 
 ### Context Content
 1. GamePanel
@@ -11,13 +9,13 @@
 * Left
 * Right
 * Down
-4. Rotate
-5. BoundaryCheck
+2. Rotate
+3. BoundaryCheck
 * left
 * right
 * bottom
-6. removeRow
-7. scoreCalculate
-8. randomNextShape
-9. Timer
+4. removeRow
+5. scoreCalculate
+6. randomNextShape
+7. Timer
 * scheduleDownMove
