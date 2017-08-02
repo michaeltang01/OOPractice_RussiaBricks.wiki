@@ -1,9 +1,10 @@
-### Takt1: 
+### Takt 1: 
 
-1. Draw the GameBoard
-2. Draw the GamePanel
-3. Random generate bricks
-4. Implement move down the brick
+1. get familiar with java FX (each member) 
+2. Draw the GameBoard
+3. Draw the GamePanel
+4. Random generate bricks
+5. Implement move down the brick
 
 
 ### Takt2:
