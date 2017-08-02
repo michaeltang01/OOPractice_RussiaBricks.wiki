@@ -12,7 +12,7 @@
 3. When to end the game(calculate the height of occupiedBricks).
 4. Shape Factory
 
-###Takt3:
+### Takt3:
 1. Fill gameboard with scorepanel, nextshapepanel.
 2. Timer
 
